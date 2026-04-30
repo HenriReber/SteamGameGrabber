@@ -1,0 +1,63 @@
+<!doctype html>
+<html>
+  <head>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 10px;
+        background: #1e1e1e;
+        color: white;
+        width: 200px;
+      }
+
+      .container {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      button {
+        padding: 10px;
+        border: none;
+        border-radius: 8px;
+        font-size: 14px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: all 0.2s ease;
+      }
+
+      #txt-de,
+      #txt-en {
+        background: #3b82f6;
+        color: white;
+      }
+
+      #csv-de,
+      #csv-en {
+        background: #10b981;
+        color: white;
+      }
+
+      button:hover {
+        transform: scale(1.05);
+        opacity: 0.9;
+      }
+
+      button:active {
+        transform: scale(0.98);
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <button id="txt-de">TXT Deutsch</button>
+      <button id="txt-en">TXT English</button>
+
+      <button id="csv-de">CSV Deutsch</button>
+      <button id="csv-en">CSV English</button>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

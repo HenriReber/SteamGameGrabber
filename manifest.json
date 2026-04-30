@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Game Exporter",
+  "version": "1.0",
+  "permissions": ["activeTab", "scripting", "clipboardWrite", "downloads"],
+  "host_permissions": ["https://store.steampowered.com/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/cloudIcon16.png",
+      "32": "icons/cloudIcon32.png",
+      "48": "icons/cloudIcon48.png"
+    }
+  },
+  "icons": {
+    "16": "icons/cloudIcon16.png",
+    "32": "icons/cloudIcon32.png",
+    "48": "icons/cloudIcon48.png",
+    "128": "icons/cloudIcon128.png"
+  }
+}
